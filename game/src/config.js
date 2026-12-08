@@ -55,7 +55,7 @@ export const SNAPSHOTS = {
     memory: "41' CORAL LEVELLED — STAY COMPACT",
     threat: 16,
     leftNote: "NEXT TURN AT 75:00",
-    rightNote: "MAGENTA KEEPER · GLOVES UP",
+    rightNote: "VIOLET KEEPER · GLOVES UP",
     shootXg: 0.34,
     cutbackXg: 0.27,
   },
